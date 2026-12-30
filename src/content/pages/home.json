@@ -1,0 +1,91 @@
+{
+  "hero": {
+    "headline": "Neptune Marine Construction    Diving & Salvage",
+    "headlineAccent": "Built Tough, Built Right.",
+    "subheadline": "Based in Granbury, TX — serving lakes and waterways across the Greater Dallas–Fort Worth area. Dock building, wharf repair, underwater inspection, and salvage work.",
+    "ctaPrimary": "Get a Free Quote",
+    "ctaSecondary": "Our Services"
+  },
+  "services": [
+    {
+      "id": "s1",
+      "name": "Dock Building",
+      "description": "Custom residential and commercial docks engineered for Texas rivers & lakes.",
+      "slug": "dock-building"
+    },
+    {
+      "id": "s2",
+      "name": "Wharf Repair",
+      "description": "Structural assessment and full-scope repair for aging wharves, piers, pilings and docks.",
+      "slug": "wharf-repair"
+    },
+    {
+      "id": "s3",
+      "name": "Underwater Inspection",
+      "description": "Certified dive teams inspect submerged structures, pilings, and foundations.",
+      "slug": "underwater-inspection"
+    },
+    {
+      "id": "s4",
+      "name": "Salvage Work",
+      "description": "Marine salvage and recovery operations across DFW waterways.",
+      "slug": "salvage"
+    }
+  ],
+  "stats": [
+    {
+      "id": "st1",
+      "value": "30+",
+      "label": "Years in Business"
+    },
+    {
+      "id": "st2",
+      "value": "100+",
+      "label": "Projects Completed"
+    },
+    {
+      "id": "st3",
+      "value": "150mi",
+      "label": "Service Radius"
+    }
+  ],
+  "serviceAreas": {
+    "heading": "We Work Where You Are",
+    "subheading": "Covering lakes and waterways across the Greater Dallas–Fort Worth region.",
+    "lakes": [
+      {
+        "id": "l1",
+        "name": "Lake Granbury"
+      },
+      {
+        "id": "l2",
+        "name": "Lake Weatherford"
+      },
+      {
+        "id": "l3",
+        "name": "Lake Bridgeport"
+      },
+      {
+        "id": "l4",
+        "name": "Eagle Mountain Lake"
+      },
+      {
+        "id": "l5",
+        "name": "Lake Worth"
+      },
+      {
+        "id": "l6",
+        "name": "Joe Pool Lake"
+      },
+      {
+        "id": "l7",
+        "name": "Lewisville Lake"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Ready to Start Your Project?",
+    "subheading": "We assess, plan, and execute — on time, on budget, no excuses. Get a free quote from our team today.",
+    "buttonLabel": "Request a Free Quote"
+  }
+}

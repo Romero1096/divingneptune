@@ -1,0 +1,27 @@
+/* Auto-generated reposition overrides — do not edit manually */
+
+img[src$="/id/176058267/photo/professional-diver.jpg?b=1&s=2048x2048&w=0&k=20&c=xV0xLcdIyh1KlYQcWDB8jvdRST-Ua94MJSztbR7idnw="] {
+  object-fit: cover !important;
+  object-position: 0% 50% !important;
+}
+
+img[src$="/airo-assets/uploads/imported-image-1792608938306-dde76328.jpg"] {
+  object-fit: cover !important;
+  object-position: 0% 0% !important;
+}
+
+img[src$="/airo-assets/images/pages/home/service-wharf-repair?_v=1792528862579&_t=1792682886294"] {
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+}
+
+img[src$="/airo-assets/images/pages/home/service-underwater-inspection?_v=1792528865536&_t=1792683335569"] {
+  object-fit: cover !important;
+  object-position: 50% 50% !important;
+  transform: scale(1.3000000000000003) !important;
+  transform-origin: 50% 50% !important;
+}
+
+:has(> img[src$="/airo-assets/images/pages/home/service-underwater-inspection?_v=1792528865536&_t=1792683335569"]) {
+  overflow: hidden;
+}
