@@ -37,7 +37,7 @@ export default function HomePage() {
       postalCode: '76048',
       addressCountry: 'US'
     },
-    telephone: '+18175550000',
+    telephone: '+18179435456',
     areaServed: 'Greater Dallas-Fort Worth, TX',
     url: 'https://divingneptune.com'
   };

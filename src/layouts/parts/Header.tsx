@@ -52,14 +52,14 @@ onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style
           {/* CTA + Mobile Toggle */}
           <div className="flex items-center gap-4">
             <a
-              href="tel:+18323818150"
+              href="tel:+18179435456"
               className="hidden lg:flex items-center gap-2 text-sm font-semibold transition-colors duration-200"
               style={{ color: 'hsl(var(--muted-foreground))' }}
               onMouseEnter={(e) => (e.currentTarget.style.color = 'hsl(var(--primary))')}
               onMouseLeave={(e) => (e.currentTarget.style.color = 'hsl(var(--muted-foreground))')}
             >
               <Phone size={14} />
-              832-381-8150
+              817-943-5456
             </a>
             <Link
               to="/contact"
