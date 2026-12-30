@@ -25,13 +25,6 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link to="/" className="inline-block mb-5">
-              <img
-                src="/images/logo.jpg"
-                alt="Neptune Marine Construction"
-                className="block h-auto max-h-14 w-auto max-w-[240px] object-contain" />
-              
-            </Link>
             <p className="text-sm leading-relaxed mb-6" style={{ color: "#f5f5f5" }}>
               Marine construction specialists serving the Greater Dallas–Fort Worth area from our base in Granbury, TX.
             </p>

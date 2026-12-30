@@ -30,14 +30,8 @@ export default function Header() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-20 md:h-24">
-          {/* Logo */}
-          <Link to="/" className="flex items-center shrink-0 min-w-0">
-            <img
-              src="/images/logo.jpg"
-              alt="Neptune Marine Construction"
-              className="block h-auto max-h-14 md:max-h-16 w-auto max-w-[280px] object-contain"
-            />
-          </Link>
+          {/* Logo removed by request; empty spacer keeps the menu where it was */}
+          <div aria-hidden="true" />
 
           {/* Desktop Nav */}
           <nav aria-label="Main navigation" className="hidden md:flex items-center gap-8">
