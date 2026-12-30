@@ -2,7 +2,7 @@ import { useRef } from 'react';
 import { Link } from 'react-router';
 import { Helmet } from '@dr.pogodin/react-helmet';
 import { motion } from 'motion/react';
-import { ArrowRight, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 import { home } from 'virtual:content';
 
 const fadeUp = {
@@ -87,16 +87,6 @@ export default function HomePage() {
                 {home.hero.subheadline}
               </motion.p>
               <motion.div variants={fadeUp} className="flex flex-wrap gap-4">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center gap-2 px-7 py-4 text-sm font-bold tracking-wide rounded transition-all duration-200"
-                  style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }}
-                  onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary) / 0.85)';(e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';}}
-                  onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary))';(e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';}}>
-                  
-                  {home.hero.ctaPrimary}
-                  <ArrowRight size={16} />
-                </Link>
                 <a
                   href="#services"
                   className="inline-flex items-center gap-2 px-7 py-4 text-sm font-bold tracking-wide rounded border transition-all duration-200"
@@ -160,11 +150,6 @@ export default function HomePage() {
                 <motion.p variants={fadeUp} className="text-xs font-bold tracking-widest uppercase mb-3" style={{ color: 'hsl(var(--primary))' }}>Where We Work</motion.p>
                 <motion.h2 variants={fadeUp} className="font-heading text-4xl md:text-5xl font-extrabold leading-tight mb-6" style={{ color: 'hsl(var(--foreground))' }}>{home.serviceAreas.heading}</motion.h2>
                 <motion.p variants={fadeUp} className="text-base leading-relaxed mb-10" style={{ color: 'hsl(var(--muted-foreground))' }}>{home.serviceAreas.subheading}</motion.p>
-                <motion.div variants={fadeUp}>
-                  <Link to="/contact" className="inline-flex items-center gap-2 px-6 py-3.5 text-sm font-bold tracking-wide rounded transition-all duration-200" style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }} onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary) / 0.85)';}} onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary))';}}>
-                    Check Your Area <ArrowRight size={15} />
-                  </Link>
-                </motion.div>
               </motion.div>
               <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger} className="flex flex-col gap-0">
                 {home.serviceAreas.lakes.map((lake, i) =>
@@ -190,12 +175,6 @@ export default function HomePage() {
               <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={stagger}>
                 <motion.h2 variants={fadeUp} className="font-heading text-4xl md:text-5xl font-extrabold leading-tight mb-5" style={{ color: 'hsl(var(--foreground))' }}>{home.cta.heading}</motion.h2>
                 <motion.p variants={fadeUp} className="text-base leading-relaxed" style={{ color: 'hsl(var(--muted-foreground))' }}>{home.cta.subheading}</motion.p>
-              </motion.div>
-              <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} className="flex lg:justify-end">
-                <Link to="/contact" className="inline-flex items-center gap-3 px-8 py-5 text-base font-bold tracking-wide rounded transition-all duration-200" style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }} onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary) / 0.85)';(e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-2px)';}} onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {(e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary))';(e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';}}>
-                  {home.cta.buttonLabel}
-                  <ArrowRight size={18} />
-                </Link>
               </motion.div>
             </div>
           </div>

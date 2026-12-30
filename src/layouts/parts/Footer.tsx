@@ -105,9 +105,7 @@ export default function Footer() {
             <ul className="flex flex-col gap-3">
               {[
               { label: 'About Us', href: '/about' },
-              { label: 'Project Gallery', href: '/gallery' },
-              { label: 'Contact', href: '/contact' },
-              { label: 'Get a Quote', href: '/contact' }].
+              { label: 'Project Gallery', href: '/gallery' }].
               map((link) =>
               <li key={link.href}>
                   <Link

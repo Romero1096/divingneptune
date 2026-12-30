@@ -49,7 +49,7 @@ onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style
             ))}
           </nav>
 
-          {/* CTA + Mobile Toggle */}
+          {/* Phone + Mobile Toggle */}
           <div className="flex items-center gap-4">
             <a
               href="tel:+18179435456"
@@ -61,24 +61,6 @@ onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style
               <Phone size={14} />
               817-943-5456
             </a>
-            <Link
-              to="/contact"
-              className="hidden md:inline-flex items-center px-5 py-2.5 text-sm font-bold tracking-wide rounded transition-all duration-200"
-              style={{
-                background: 'hsl(var(--primary))',
-                color: 'hsl(var(--primary-foreground))',
-              }}
-onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {
-                    (e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary) / 0.85)';
-                    (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(-1px)';
-                  }}
-                  onMouseLeave={(e: React.MouseEvent<HTMLAnchorElement>) => {
-                    (e.currentTarget as HTMLAnchorElement).style.background = 'hsl(var(--primary))';
-                    (e.currentTarget as HTMLAnchorElement).style.transform = 'translateY(0)';
-                  }}
-            >
-              Get a Quote
-            </Link>
             <button
               className="md:hidden p-2 rounded"
               style={{ color: 'hsl(var(--foreground))' }}
@@ -108,14 +90,6 @@ onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {
               {link.label}
             </Link>
           ))}
-          <Link
-            to="/contact"
-            className="inline-flex items-center justify-center px-5 py-3 text-sm font-bold tracking-wide rounded mt-2"
-            style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }}
-            onClick={() => setMenuOpen(false)}
-          >
-            Get a Quote
-          </Link>
         </div>
       )}
     </header>
