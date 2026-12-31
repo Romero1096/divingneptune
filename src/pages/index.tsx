@@ -58,32 +58,31 @@ export default function HomePage() {
 
       <main>
         {/* HERO */}
-        <section className="relative flex flex-col md:flex-row md:items-end md:min-h-screen pt-20" style={{ background: 'hsl(var(--background))' }}>
-          <div className="relative md:absolute md:inset-0 overflow-hidden">
+        <section className="relative pt-20 md:pt-24" style={{ background: 'hsl(var(--background))' }}>
+          <div className="flex flex-col md:flex-row-reverse md:items-center md:gap-10 md:max-w-7xl md:mx-auto md:px-6 lg:px-8 md:h-[calc(100vh-6rem)] md:min-h-[30rem]">
+          <div className="md:shrink-0 md:w-[min(40%,calc((100vh-9rem)*0.663))]">
             <img
               src="/images/hero.jpg"
               alt="Marine construction underwater work"
-              className="block w-full h-auto md:h-full object-contain"
+              className="block w-full h-auto md:rounded-md"
               loading="eager"
               fetchPriority="high"
-              width={1920}
-              height={1080} />
-            
-            <div className="hidden md:block absolute inset-0 pointer-events-none" style={{ background: 'linear-gradient(to top, rgba(26,30,36,0.97) 0%, rgba(26,30,36,0.6) 50%, rgba(26,30,36,0.4) 100%)' }} />
+              width={1125}
+              height={1696} />
           </div>
-          <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-6 md:pt-0 pb-14 md:pb-28 w-full">
+          <div className="md:flex-1 md:min-w-0 px-6 md:px-0 pt-6 md:pt-0 pb-14 md:pb-0">
             <motion.div initial="hidden" animate="visible" variants={stagger} className="max-w-4xl">
-              <motion.p variants={fadeUp} className="text-lg font-bold tracking-widest uppercase mb-6" style={{ color: "#ffffff" }}>
+              <motion.p variants={fadeUp} className="text-lg font-bold tracking-widest uppercase mb-6 md:mb-4" style={{ color: "#ffffff" }}>
                 Granbury, TX — Serving Greater Dallas–Fort Worth
               </motion.p>
-              <motion.h1 variants={fadeUp} className="font-heading text-5xl md:text-6xl lg:text-7xl font-extrabold leading-none mb-4" style={{ color: 'hsl(var(--foreground))' }}>
+              <motion.h1 variants={fadeUp} className="font-heading text-5xl md:text-[length:clamp(2.25rem,min(4.4vw,9vh),4rem)] font-extrabold leading-none mb-4 md:mb-3" style={{ color: 'hsl(var(--foreground))' }}>
             {home.hero.headline.split(/(\s{2,})/).map((part, i) => i % 2 === 0 ? part : (
-                  <span key={i}><br className="md:hidden" /><span className="hidden md:inline">{part}</span></span>))}
+                  <br key={i} />))}
               </motion.h1>
-              <motion.h2 variants={fadeUp} className="font-heading text-5xl md:text-6xl lg:text-7xl font-extrabold leading-none mb-8" style={{ color: 'hsl(var(--primary))' }}>
+              <motion.h2 variants={fadeUp} className="font-heading text-5xl md:text-[length:clamp(2.25rem,min(4.4vw,9vh),4rem)] font-extrabold leading-none mb-8 md:mb-5" style={{ color: 'hsl(var(--primary))' }}>
                 {home.hero.headlineAccent}
               </motion.h2>
-              <motion.p variants={fadeUp} className="text-base md:text-lg max-w-2xl mb-10 leading-relaxed" style={{ color: 'hsl(var(--muted-foreground))' }}>
+              <motion.p variants={fadeUp} className="text-base md:text-lg max-w-2xl mb-10 md:mb-6 leading-relaxed" style={{ color: 'hsl(var(--muted-foreground))' }}>
                 {home.hero.subheadline}
               </motion.p>
               <motion.div variants={fadeUp} className="flex flex-wrap gap-4">
@@ -98,6 +97,7 @@ export default function HomePage() {
                 </a>
               </motion.div>
             </motion.div>
+          </div>
           </div>
         </section>
 
