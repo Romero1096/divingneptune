@@ -27,30 +27,35 @@ export default function HomePage() {
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'LocalBusiness',
+    '@type': 'GeneralContractor',
+    '@id': 'https://divingneptune.com/#organization',
+    image: 'https://divingneptune.com/images/hero.jpg',
+    logo: 'https://divingneptune.com/icon-512.png',
+    knowsAbout: ['Dock building', 'Wharf repair', 'Underwater inspection', 'Commercial diving', 'Underwater construction', 'Marine salvage'],
     name: 'Neptune Marine Construction',
     description: 'Marine construction specialists serving Greater Dallas-Fort Worth from Granbury, TX.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Granbury',
       addressRegion: 'TX',
-      postalCode: '76048',
+      postalCode: '76049',
       addressCountry: 'US'
     },
     telephone: '+18179435456',
-    areaServed: 'Greater Dallas-Fort Worth, TX',
-    url: 'https://divingneptune.com'
+    areaServed: ['Granbury, TX', 'Weatherford, TX', 'Fort Worth, TX', 'Dallas, TX', 'Lake Granbury', 'Lake Weatherford', 'Lake Bridgeport', 'Eagle Mountain Lake', 'Lake Worth', 'Joe Pool Lake', 'Lewisville Lake'],
+    url: 'https://divingneptune.com/'
   };
 
   return (
     <>
       <Helmet>
-        <title>Neptune Marine Construction — Dock Building & Marine Services | Granbury TX</title>
-        <meta name="description" content="Neptune Marine Construction — dock building, wharf repair, underwater inspection, and salvage work serving the Greater Dallas-Fort Worth area from Granbury, TX." />
+        <title>Neptune Marine Construction | Docks, Diving & Salvage, Granbury TX</title>
+        <meta name="description" content="Neptune Marine Construction in Granbury, TX. Dock building, wharf repair, commercial diving, underwater inspection and marine salvage across DFW. Call 817-943-5456." />
         <link rel="canonical" href="https://divingneptune.com/" />
         <meta property="og:title" content="Neptune Marine Construction — Built Tough, Built Right" />
         <meta property="og:description" content="Marine construction specialists serving Greater DFW from Granbury, TX." />
         <meta property="og:type" content="website" />
+        <meta property="og:image" content="https://divingneptune.com/images/dock-building.jpg" />
         <meta property="og:url" content="https://divingneptune.com/" />
         <meta name="twitter:card" content="summary_large_image" />
         <script type="application/ld+json">{JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>

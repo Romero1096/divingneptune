@@ -4,6 +4,6 @@ export interface SiteMeta {
 }
 
 export const siteMeta: SiteMeta = {
-	name: "",
+	name: "Neptune Marine Construction",
 	summary: "",
 };
