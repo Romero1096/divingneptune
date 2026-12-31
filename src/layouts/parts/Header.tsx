@@ -52,14 +52,14 @@ onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => (e.currentTarget.style
           {/* Phone + Mobile Toggle */}
           <div className="flex items-center gap-4">
             <a
-              href="tel:+18179435456"
+              href="tel:+18323818150"
               className="hidden lg:flex items-center gap-2 text-sm font-semibold transition-colors duration-200"
               style={{ color: 'hsl(var(--muted-foreground))' }}
               onMouseEnter={(e) => (e.currentTarget.style.color = 'hsl(var(--primary))')}
               onMouseLeave={(e) => (e.currentTarget.style.color = 'hsl(var(--muted-foreground))')}
             >
               <Phone size={14} />
-              817-943-5456
+              832-381-8150
             </a>
             <button
               className="md:hidden p-2 rounded"

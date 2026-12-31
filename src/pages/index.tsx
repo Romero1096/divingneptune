@@ -41,7 +41,7 @@ export default function HomePage() {
       postalCode: '76049',
       addressCountry: 'US'
     },
-    telephone: '+18179435456',
+    telephone: '+18323818150',
     areaServed: ['Granbury, TX', 'Weatherford, TX', 'Fort Worth, TX', 'Dallas, TX', 'Lake Granbury', 'Lake Weatherford', 'Lake Bridgeport', 'Eagle Mountain Lake', 'Lake Worth', 'Joe Pool Lake', 'Lewisville Lake'],
     url: 'https://divingneptune.com/'
   };
@@ -50,7 +50,7 @@ export default function HomePage() {
     <>
       <Helmet>
         <title>Neptune Marine Construction | Docks, Diving & Salvage, Granbury TX</title>
-        <meta name="description" content="Neptune Marine Construction in Granbury, TX. Dock building, wharf repair, commercial diving, underwater inspection and marine salvage across DFW. Call 817-943-5456." />
+        <meta name="description" content="Neptune Marine Construction in Granbury, TX. Dock building, wharf repair, commercial diving, underwater inspection and marine salvage across DFW. Call 832-381-8150." />
         <link rel="canonical" href="https://divingneptune.com/" />
         <meta property="og:title" content="Neptune Marine Construction — Built Tough, Built Right" />
         <meta property="og:description" content="Marine construction specialists serving Greater DFW from Granbury, TX." />
