@@ -1,4 +1,4 @@
 # divingneptune.com
 
-This branch is the live site (GitHub Pages). The editable code is on the `source` branch.
-To change the site: edit on `source`, run `npm install && npm run build`, copy `dist/client` here.
+This branch is the live site (GitHub Pages): plain HTML, CSS and JavaScript. Edit these files directly.
+The old React version is on the `source` branch and tag `before-redesign-2026-12-31`.
